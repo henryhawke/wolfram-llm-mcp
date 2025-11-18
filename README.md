@@ -3,6 +3,10 @@
 
 A Model Context Protocol (MCP) server that provides access to Wolfram Alpha's computational knowledge engine through natural language queries.
 
+<a href="https://glama.ai/mcp/servers/@henryhawke/wolfram-llm-mcp">
+  <img width="380" height="200" src="https://glama.ai/mcp/servers/@henryhawke/wolfram-llm-mcp/badge" alt="Wolfram Alpha Server MCP server" />
+</a>
+
 ## Features
 
 - 🧮 **Mathematical Calculations**: Solve equations, perform complex calculations, and work with mathematical formulas
